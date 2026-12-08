@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Practice 5: Course enquiry</title>
+</head>
+<body>
+  <h1>Course enquiry</h1>
+
+  <form action="#">
+    <p>
+      <label for="fullname">Full name</label><br>
+      <input type="text" id="fullname" name="fullname" placeholder="Enter your name" required>
+    </p>
+    <p>
+      <label for="phone">Phone</label><br>
+      <input type="tel" id="phone" name="phone" placeholder="10-digit number" maxlength="10">
+    </p>
+    <p>
+      <label for="dob">Date of birth</label><br>
+      <input type="date" id="dob" name="dob">
+    </p>
+    <p>
+      <label for="course">Preferred course</label><br>
+      <select id="course" name="course">
+        <option value="">Choose</option>
+        <option value="bca">BCA</option>
+        <option value="mca">MCA</option>
+        <option value="bsc">B.Sc</option>
+      </select>
+    </p>
+    <p>
+      Mode of study:<br>
+      <label><input type="radio" name="mode" value="online"> Online</label>
+      <label><input type="radio" name="mode" value="classroom"> Classroom</label>
+    </p>
+    <p>
+      Subjects of interest:<br>
+      <label><input type="checkbox" name="interest" value="python"> Python</label>
+      <label><input type="checkbox" name="interest" value="web"> Web</label>
+      <label><input type="checkbox" name="interest" value="data"> Data</label>
+    </p>
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+  </form>
+</body>
+</html>

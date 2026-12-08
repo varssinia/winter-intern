@@ -1,0 +1,75 @@
+<html>
+<head>
+  <title>Travel Booking</title>
+  <style>
+    /* Optional styling: CSS comes later in the course */
+    body { font-family: Arial, sans-serif; max-width: 640px; margin: 0 auto; padding: 16px; }
+    label { display: block; margin-top: 12px; font-weight: bold; }
+    input, select, textarea { width: 100%; padding: 6px; box-sizing: border-box; }
+    input[type="radio"], input[type="checkbox"] { width: auto; }
+    .choice { display: inline-block; font-weight: normal; margin-right: 12px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>VV Travels</h1>
+  </header>
+
+  <nav>
+    <a href="#">Home</a> | <a href="#">Destinations</a> | <a href="#">Book Now</a>
+  </nav>
+
+  <main>
+    <h2>Travel Booking Form</h2>
+    <form action="#" method="post">
+
+      <label for="fullname">Full name</label>
+      <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+      <label for="phone">Phone</label>
+      <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" maxlength="10">
+
+      <label for="date">Travel date</label>
+      <input type="date" id="date" name="date" required>
+
+      <fieldset>
+        <legend>Travel type</legend>
+        <label class="choice"><input type="radio" name="traveltype" value="solo" required> Solo</label>
+        <label class="choice"><input type="radio" name="traveltype" value="family"> Family</label>
+        <label class="choice"><input type="radio" name="traveltype" value="friends"> Friends</label>
+      </fieldset>
+
+      <label for="destination">Destination</label>
+      <select id="destination" name="destination" required>
+        <option value="">Choose a destination</option>
+        <option value="tirunelveli">Tirunelveli</option>
+        <option value="chennai">Chennai</option>
+        <option value="kanyakumari">Kanyakumari</option>
+        <option value="pudukottai">Pudukottai</option>
+      </select>
+
+      <fieldset>
+        <legend>Activities</legend>
+        <label class="choice"><input type="checkbox" name="activities" value="adventure"> Adventure</label>
+        <label class="choice"><input type="checkbox" name="activities" value="shopping"> Shopping</label>
+        <label class="choice"><input type="checkbox" name="activities" value="sightseeing"> Sightseeing</label>
+      </fieldset>
+
+      <label for="requests">Special requests</label>
+      <textarea id="requests" name="requests" rows="3" placeholder="Enter your preferences"></textarea>
+
+      <p>
+        <button type="submit">Book Now</button>
+        <button type="reset">Reset</button>
+      </p>
+    </form>
+  </main>
+
+  <footer>
+    <p>Contact:vv@example.com|2026 VV Travels</p>
+  </footer>
+</body>
+</html>

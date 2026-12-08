@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Practice 6: Feedback challenge</title>
+</head>
+<body>
+  <header>
+    <h1>Class Feedback</h1>
+  </header>
+
+  <nav>
+    <a href="#">Home</a> | <a href="#">Courses</a>
+  </nav>
+
+  <main>
+    <h2>Tell us about the class</h2>
+    <ol>
+      <li>Fill in your name and email</li>
+      <li>Give a rating and choose what you liked</li>
+      <li>Add comments and submit</li>
+    </ol>
+
+    <form action="#" method="post">
+      <p>
+        <label for="sname">Student name</label><br>
+        <input type="text" id="sname" name="sname" required>
+      </p>
+      <p>
+        <label for="email">Email</label><br>
+        <input type="email" id="email" name="email" required>
+      </p>
+      <p>
+        Rating:
+        <label><input type="radio" name="rating" value="1" required> 1</label>
+        <label><input type="radio" name="rating" value="2"> 2</label>
+        <label><input type="radio" name="rating" value="3"> 3</label>
+        <label><input type="radio" name="rating" value="4"> 4</label>
+        <label><input type="radio" name="rating" value="5"> 5</label>
+      </p>
+      <p>
+        What did you like?
+        <label><input type="checkbox" name="liked" value="examples"> Examples</label>
+        <label><input type="checkbox" name="liked" value="pace"> Pace</label>
+        <label><input type="checkbox" name="liked" value="activities"> Activities</label>
+      </p>
+      <p>
+        <label for="day">Day attended</label><br>
+        <select id="day" name="day">
+          <option value="day1">Day 1</option>
+          <option value="day2">Day 2</option>
+          <option value="day3">Day 3</option>
+        </select>
+      </p>
+      <p>
+        <label for="comments">Comments</label><br>
+        <textarea id="comments" name="comments" rows="3"></textarea>
+      </p>
+      <button type="submit">Submit</button>
+    </form>
+
+    <h2>Recent ratings</h2>
+    <table border="1">
+      <tr><th>Name</th><th>Rating</th></tr>
+      <tr><td>Priya</td><td>5</td></tr>
+      <tr><td>Arun</td><td>4</td></tr>
+      <tr><td>Meena</td><td>5</td></tr>
+    </table>
+  </main>
+
+  <footer>
+    <p>Contact: info@example.com</p>
+  </footer>
+</body>
+</html>

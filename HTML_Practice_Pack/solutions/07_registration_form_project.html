@@ -1,0 +1,77 @@
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration</title>
+  <style>
+    /* Optional styling: CSS comes later in the course */
+    body { font-family: Arial, sans-serif; max-width: 640px; margin: 0 auto; padding: 16px; }
+    label { display: block; margin-top: 12px; font-weight: bold; }
+    input, select, textarea { width: 100%; padding: 6px; box-sizing: border-box; }
+    input[type="radio"], input[type="checkbox"] { width: auto; }
+    .choice { display: inline-block; font-weight: normal; margin-right: 12px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Sunrise College</h1>
+  </header>
+
+  <nav>
+    <a href="#">Home</a> |
+    <a href="#">Courses</a> |
+    <a href="#">Register</a>
+  </nav>
+
+  <main>
+    <h2>Student Registration</h2>
+    <form action="#" method="post">
+      <label for="fullname">Full name</label>
+      <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+      <label for="phone">Phone</label>
+      <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" maxlength="10">
+
+      <label for="dob">Date of birth</label>
+      <input type="date" id="dob" name="dob" required>
+
+      <fieldset>
+        <legend>Gender</legend>
+        <label class="choice"><input type="radio" name="gender" value="female" required> Female</label>
+        <label class="choice"><input type="radio" name="gender" value="male"> Male</label>
+        <label class="choice"><input type="radio" name="gender" value="other"> Other</label>
+      </fieldset>
+
+      <label for="course">Course</label>
+      <select id="course" name="course" required>
+        <option value="">Choose a course</option>
+        <option value="bca">BCA</option>
+        <option value="mca">MCA</option>
+        <option value="bsc">B.Sc</option>
+      </select>
+
+      <fieldset>
+        <legend>Interests</legend>
+        <label class="choice"><input type="checkbox" name="interests" value="coding"> Coding</label>
+        <label class="choice"><input type="checkbox" name="interests" value="design"> Design</label>
+        <label class="choice"><input type="checkbox" name="interests" value="sports"> Sports</label>
+      </fieldset>
+
+      <label for="address">Address</label>
+      <textarea id="address" name="address" rows="3" placeholder="House no, street, city"></textarea>
+
+      <p>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </p>
+    </form>
+  </main>
+
+  <footer>
+    <p>Contact: info@example.com|2026 Sunrise College</p>
+  </footer>
+</body>
+</html>
