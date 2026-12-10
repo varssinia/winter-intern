@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marks Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <h1>Marks Calculator</h1>
+      <label for="m1">English</label>
+      <input type="number" id="m1" min="0" max="100" placeholder="0 to 100">
+      <label for="m2">Maths</label>
+      <input type="number" id="m2" min="0" max="100" placeholder="0 to 100">
+      <label for="m3">Science</label>
+      <input type="number" id="m3" min="0" max="100" placeholder="0 to 100">
+      <label for="m4">Social Science</label>
+      <input type="number" id="m4" min="0" max="100" placeholder="0 to 100">
+      <label for="m5">Computer</label>
+      <input type="number" id="m5" min="0" max="100" placeholder="0 to 100">
+
+      <button id="calcBtn">Calculate</button>
+      <button id="clearBtn">Clear</button>
+
+      <p id="error"></p>
+
+      <div class="result" id="result">
+        <p>Total: <strong id="total">-</strong></p>
+        <p>Average: <strong id="average">-</strong></p>
+        <p>Grade: <strong id="grade">-</strong></p>
+        <p>Result: <strong id="status">-</strong></p>
+      </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
